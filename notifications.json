@@ -12,5 +12,11 @@
   {
     "validUntilUtc": "2026-11-15T00:00:00Z",
     "message": "MeteoGate is currently experiencing issues with its cloud service provider, which is affecting the availability of some services. We’re working hard to resolve the impacts as soon as possible. As a precaution all existing apikeys will be nullified and you can request a new one from the MeteoGate portal. We’re sorry for any issues this is causing you."
+  },
+  {
+    "validUntilUtc": "2026-12-15T00:00:00Z",
+    "message": "MeteoGate is currently experiencing issues with its cloud service provider. As a precaution all existing apikeys will be nullified and you can request a new one from the MeteoGate portal. Some Data providers have moved to back up URLs - See discussion forum for details. We’re sorry for any issues this has caused you.",
+    "linkText": "Discussion forum",
+    "linkUrl": "https://github.com/orgs/Meteogate/discussions/22"
   }
 ]
