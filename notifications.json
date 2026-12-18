@@ -18,5 +18,11 @@
     "message": "MeteoGate is currently experiencing issues with its cloud service provider. As a precaution all existing apikeys will be nullified and you can request a new one from the MeteoGate portal. Some Data providers have moved to back up URLs - See discussion forum for details. We’re sorry for any issues this has caused you.",
     "linkText": "Discussion forum",
     "linkUrl": "https://github.com/orgs/Meteogate/discussions/22"
+  },
+  {
+    "validUntilUtc": "2026-12-24T00:00:00Z",
+    "message": "The surface observations system has planned maintenance on 18 Dec 2026, at 12 UTC. The system will have about 30 minutes downtime and due to the short timespan of data, will initially be empty after coming back online.",
+    "linkText": "Discussions forum",
+    "linkUrl": "https://github.com/orgs/Meteogate/discussions"
   }
 ]
