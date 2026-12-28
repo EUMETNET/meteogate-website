@@ -24,5 +24,11 @@
     "message": "The surface observations system has planned maintenance on 18 Dec 2026, at 12 UTC. The system will have about 30 minutes downtime and due to the short timespan of data, will initially be empty after coming back online.",
     "linkText": "Discussions forum",
     "linkUrl": "https://github.com/orgs/Meteogate/discussions"
+  },
+  {
+    "validUntilUtc": "2026-12-29T00:00:00Z",
+    "message": "We are currently experiencing an ongoing issue with the surface observations. Our team is working to fix it as soon as possible. We apologize for any inconvenience and will provide an update once it is resolved.",
+    "linkText": "Discussions forum",
+    "linkUrl": "https://github.com/orgs/Meteogate/discussions"
   }
 ]
